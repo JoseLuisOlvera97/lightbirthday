@@ -25,9 +25,9 @@ Todo el proyecto está diseñado con un enfoque de **máxima simplicidad**: sin 
 
 | Pantalla principal | Pantalla completa | Con ventana flotante |
 | :---: | :---: | :---: |
-(<img width="588" height="1280" alt="imagen" src="https://github.com/user-attachments/assets/5ab3ccf0-5b11-4afb-8bbb-fcb7590ff9d1" />
-(<img width="588" height="1280" alt="imagen" src="https://github.com/user-attachments/assets/edb093bc-49ae-4b28-9b73-dc07233a60a6" />
-(<img width="588" height="1280" alt="imagen" src="https://github.com/user-attachments/assets/6ebdc4e6-7ad3-484a-bf39-c9306e22d1ae" />
+| ![Pantalla principal](<img width="588" height="1280" alt="imagen" src="https://github.com/user-attachments/assets/5ab3ccf0-5b11-4afb-8bbb-fcb7590ff9d1" />
+ | ![Modo pantalla completa](<img width="588" height="1280" alt="imagen" src="https://github.com/user-attachments/assets/edb093bc-49ae-4b28-9b73-dc07233a60a6" />
+ | ![Modo ventanas flotantes](<img width="588" height="1280" alt="imagen" src="https://github.com/user-attachments/assets/6ebdc4e6-7ad3-484a-bf39-c9306e22d1ae" />
 
 ### Vista esquemática de cómo funcionan los modos
 
