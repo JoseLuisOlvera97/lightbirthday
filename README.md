@@ -22,11 +22,12 @@ Todo el proyecto está diseñado con un enfoque de **máxima simplicidad**: sin 
 
 ## 📸 Capturas de pantalla
 
-> 💡 *Reemplaza estas rutas con tus propias capturas dentro de una carpeta `docs/` o `screenshots/` en tu repositorio.*
 
 | Pantalla principal | Pantalla completa | Con ventana flotante |
 | :---: | :---: | :---: |
-| ![Pantalla principal](docs/screenshot_home.png) | ![Modo pantalla completa](docs/screenshot_fullscreen.png) | ![Modo ventanas flotantes](docs/screenshot_floating.png) |
+| ![Pantalla principal](<img width="588" height="1280" alt="imagen" src="https://github.com/user-attachments/assets/5ab3ccf0-5b11-4afb-8bbb-fcb7590ff9d1" />
+) | ![Modo pantalla completa]() | ![Modo ventanas flotantes](<img width="588" height="1280" alt="imagen" src="https://github.com/user-attachments/assets/6ebdc4e6-7ad3-484a-bf39-c9306e22d1ae" />
+) |
 
 ### Vista esquemática de cómo funcionan los modos
 
